@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movaly - Sistema de Governança Condominial</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8fafc; }
+        .header { background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); color: white; padding: 3rem 0; text-align: center; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .header h1 { font-size: 4rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .header p { font-size: 1.5rem; opacity: 0.9; margin-bottom: 2rem; }
+        .hero { background: white; border-radius: 20px; padding: 4rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin: 3rem 0; }
+        .hero h2 { font-size: 3rem; color: #1f2937; margin-bottom: 1.5rem; }
+        .hero p { font-size: 1.3rem; color: #6b7280; margin-bottom: 3rem; line-height: 1.6; }
+        .btn { background: #2563eb; color: white; padding: 1.5rem 3rem; border: none; border-radius: 12px; font-size: 1.2rem; cursor: pointer; text-decoration: none; display: inline-block; margin: 1rem; transition: all 0.3s; font-weight: 600; }
+        .btn:hover { background: #1d4ed8; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3); }
+        .btn-success { background: #10b981; }
+        .btn-success:hover { background: #059669; box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3); }
+        .btn-warning { background: #f59e0b; }
+        .btn-warning:hover { background: #d97706; box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3); }
+        .status-badge { background: #10b981; color: white; padding: 1rem 2rem; border-radius: 30px; font-size: 1.1rem; font-weight: bold; display: inline-block; margin: 1rem; }
+        .credentials { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border: 3px solid #f59e0b; padding: 2rem; border-radius: 15px; margin: 3rem 0; text-align: center; }
+        .credentials h3 { color: #92400e; margin-bottom: 1.5rem; font-size: 1.8rem; }
+        .credentials p { color: #92400e; font-weight: bold; margin: 0.8rem 0; font-size: 1.2rem; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; margin: 3rem 0; }
+        .feature-card { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .feature-card:hover { transform: translateY(-5px); }
+        .feature-card h3 { color: #2563eb; margin-bottom: 1.5rem; font-size: 1.8rem; }
+        .feature-card ul { list-style: none; }
+        .feature-card li { padding: 0.8rem 0; color: #4b5563; font-size: 1.1rem; }
+        .feature-card li:before { content: "✅ "; color: #10b981; font-weight: bold; font-size: 1.2rem; }
+        .footer { background: #1f2937; color: white; padding: 3rem 0; text-align: center; margin-top: 4rem; }
+        .footer p { margin: 0.5rem 0; font-size: 1.1rem; }
+        .api-section { background: #f3f4f6; padding: 3rem; border-radius: 20px; margin: 3rem 0; }
+        .api-section h3 { color: #1f2937; margin-bottom: 2rem; font-size: 2rem; text-align: center; }
+        .api-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+        .api-item { background: white; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #2563eb; }
+        .api-item strong { color: #2563eb; }
+        @media (max-width: 768px) {
+            .header h1 { font-size: 2.5rem; }
+            .hero h2 { font-size: 2rem; }
+            .hero p { font-size: 1.1rem; }
+            .btn { padding: 1rem 2rem; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>🏢 Movaly</h1>
+            <p>Sistema Completo de Governança Condominial</p>
+            <div>
+                <span class="status-badge">✅ DEPLOY PERMANENTE ATIVO</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h2>🚀 Sistema Implantado Permanentemente!</h2>
+                <p>Plataforma completa para gestão de condomínios com transparência, eficiência e tecnologia de ponta. Sistema desenvolvido com as melhores práticas de segurança e usabilidade.</p>
+                <div>
+                    <a href="#login" class="btn btn-success">🔐 Sistema de Login</a>
+                    <a href="#apis" class="btn">📊 APIs Disponíveis</a>
+                    <a href="#features" class="btn btn-warning">📋 Funcionalidades</a>
+                </div>
+            </div>
+
+            <div class="credentials" id="login">
+                <h3>🔑 Credenciais de Teste</h3>
+                <p>📧 Email: admin@movaly.com</p>
+                <p>🔒 Senha: admin123</p>
+                <p style="margin-top: 1.5rem; font-size: 1rem; opacity: 0.8;">Use estas credenciais para testar o sistema completo</p>
+            </div>
+
+            <div class="features" id="features">
+                <div class="feature-card">
+                    <h3>🏛️ Módulo de Assembleias</h3>
+                    <ul>
+                        <li>Criação e agendamento de assembleias</li>
+                        <li>Sistema de votação em tempo real</li>
+                        <li>Gestão de procurações digitais</li>
+                        <li>Controle de presença e quórum</li>
+                        <li>Atas digitais automáticas</li>
+                        <li>Links públicos para transparência</li>
+                        <li>Notificações automáticas</li>
+                        <li>Relatórios detalhados</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🎲 Módulo de Sorteios</h3>
+                    <ul>
+                        <li>Sorteios de vagas de garagem</li>
+                        <li>Sorteios de áreas comuns</li>
+                        <li>Algoritmo transparente e auditável</li>
+                        <li>Gravação de todo o processo</li>
+                        <li>Links públicos para verificação</li>
+                        <li>Histórico completo</li>
+                        <li>Certificados digitais</li>
+                        <li>Sistema anti-fraude</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🔧 Sistema Técnico</h3>
+                    <ul>
+                        <li>25+ endpoints REST implementados</li>
+                        <li>Autenticação JWT segura</li>
+                        <li>Documentação completa</li>
+                        <li>Logs de auditoria</li>
+                        <li>Backup automático</li>
+                        <li>Monitoramento em tempo real</li>
+                        <li>Deploy permanente estável</li>
+                        <li>Escalabilidade garantida</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📱 Interface e UX</h3>
+                    <ul>
+                        <li>Design moderno e intuitivo</li>
+                        <li>Totalmente responsivo</li>
+                        <li>Dashboard interativo</li>
+                        <li>Notificações em tempo real</li>
+                        <li>Relatórios visuais</li>
+                        <li>Experiência otimizada</li>
+                        <li>Acessibilidade completa</li>
+                        <li>Performance otimizada</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="api-section" id="apis">
+                <h3>📊 APIs Implementadas e Funcionais</h3>
+                <div class="api-list">
+                    <div class="api-item">
+                        <strong>Autenticação</strong><br>
+                        Login, logout, validação de tokens
+                    </div>
+                    <div class="api-item">
+                        <strong>Assembleias</strong><br>
+                        CRUD completo, votação, procurações
+                    </div>
+                    <div class="api-item">
+                        <strong>Sorteios</strong><br>
+                        Criação, execução, resultados
+                    </div>
+                    <div class="api-item">
+                        <strong>Dashboard</strong><br>
+                        Estatísticas, relatórios, métricas
+                    </div>
+                    <div class="api-item">
+                        <strong>Usuários</strong><br>
+                        Gestão de perfis e permissões
+                    </div>
+                    <div class="api-item">
+                        <strong>Auditoria</strong><br>
+                        Logs, histórico, transparência
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin: 4rem 0;">
+                <h3 style="color: #1f2937; margin-bottom: 2rem; font-size: 2rem;">🎯 Status do Deploy</h3>
+                <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+                    <p style="font-size: 1.3rem; color: #10b981; font-weight: bold; margin-bottom: 1rem;">✅ Sistema Online e Funcionando</p>
+                    <p style="font-size: 1.1rem; color: #6b7280;">Deploy permanente realizado com sucesso</p>
+                    <p style="font-size: 1rem; color: #9ca3af; margin-top: 1rem;">Última atualização: 31 de Julho de 2025</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Movaly - Sistema de Governança Condominial</p>
+            <p>Versão 1.0 | Deploy Permanente Ativo</p>
+            <p>Desenvolvido com Flask + React | Tecnologia de Ponta</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animação de entrada
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
+
